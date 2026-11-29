@@ -29,7 +29,16 @@
       <div id="result" class="result" hidden></div>
       <button id="nextButton" class="primary" hidden>다음 문제</button>
     </section>
+    <section id="recapCard" class="recap-card" hidden>
+      <p class="eyebrow blue">오늘의 개념 다시 보기</p>
+      <h2 id="recapTitle"></h2>
+      <div class="recap-block"><strong>쉽게 말하면</strong><p id="recapEasy"></p></div>
+      <div class="recap-block"><strong>생활에서는 이렇게 적용돼요</strong><p id="recapExample"></p></div>
+      <div class="recap-block"><strong>왜 알아두면 좋을까요?</strong><p id="recapWhy"></p></div>
+      <button id="continueButton" class="primary">다음 문제 풀기</button>
+    </section>
     <section class="tip-card"><strong>오늘 기억할 한 문장</strong><p id="memory"></p></section>
+    <section class="notification-card"><div><strong>매일 오전 8시 30분</strong><p id="notificationStatus">경제 퀴즈 알림을 받아 보세요.</p></div><button id="notificationButton" class="secondary" type="button">알림 받기</button></section>
     <footer>학습 기록은 이 기기에만 저장됩니다.</footer>
   </main>
   <script src="app.js"></script>
