@@ -1,4 +1,4 @@
-const appleIcon=document.createElement('link');appleIcon.rel='apple-touch-icon';appleIcon.href='icons/app-icon.png';document.head.append(appleIcon);
+const appleIcon=document.createElement('link');appleIcon.rel='apple-touch-icon';appleIcon.href='app-icon.png';document.head.append(appleIcon);
 const quizBank=[
   {c:'경제 기초',t:'돈에도 가격이 있을까요?',q:'100만 원을 연 5% 금리로 1년간 빌렸다면, 단순 계산으로 내야 하는 이자는 얼마일까요?',a:['5만 원','10만 원','50만 원','100만 원'],n:0,e:'금리는 돈을 빌려 쓰는 가격이에요. 100만 원의 5%는 5만 원입니다.',m:'금리가 오르면 돈을 빌리는 비용도 커져요.'},
   {c:'경제 기초',t:'물가가 오르면?',q:'작년에는 1,000원이던 우유가 올해 1,200원이 되었습니다. 가장 알맞은 설명은 무엇일까요?',a:['물가가 올랐다','금리가 내렸다','환율이 떨어졌다','생산량이 늘었다'],n:0,e:'같은 물건의 가격이 전반적으로 오르는 현상을 물가 상승이라고 해요.',m:'물가는 우리가 사는 물건과 서비스의 가격 흐름이에요.'},

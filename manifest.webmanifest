@@ -1,1 +1,1 @@
-{"name":"하루경제 2.0","short_name":"하루경제","description":"매일 3분 경제 퀴즈","start_url":"./","display":"standalone","background_color":"#f5f7fb","theme_color":"#3182f6","lang":"ko","icons":[{"src":"icons/app-icon.png","sizes":"1254x1254","type":"image/png","purpose":"any maskable"}]}
+{"name":"하루경제 2.0","short_name":"하루경제","description":"매일 3분 경제 퀴즈","start_url":"./","display":"standalone","background_color":"#f5f7fb","theme_color":"#3182f6","lang":"ko","icons":[{"src":"app-icon.png","sizes":"1254x1254","type":"image/png","purpose":"any maskable"}]}
